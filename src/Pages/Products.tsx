@@ -1,6 +1,11 @@
 import Shop from "./Shop";
 import phone from "../assets/phone.jpg";
 import { useReducer } from "react";
+import redmi13 from "../assets/redmi 13.jpg"
+import Samsung from "../assets/Samsung.jpg"
+import Zfold from "../assets/Z fold.jpg"
+import Iphone16 from "../assets/Iphone 16.jpg";
+import Macbook from "../assets/Mackbook.jpg"
 
 
 interface Product {
@@ -8,7 +13,7 @@ interface Product {
   text: string;
   price: string;
   brand: string;
-  img?: string;
+  image: string;
   quantity?: number;
 }
 
@@ -48,36 +53,42 @@ const Products = () => {
       text: "Phones & Tablets.",
       price: "₦ 107,550",
       brand: "XIOAMI Redmi A5",
+      image: phone,
     },
     {
       Id: 2,
       text: "Phones & Tablets.",
       price: "₦ 120,577",
       brand: "Samsung Galaxy A05",
+      image: Samsung,
     },
     {
       Id: 3,
       text: "Phones & Tablets.",
       price: "₦ 330, 300",
       brand: "XIOAMI Redmi 13",
+      image: redmi13,
     },
     {
       Id: 4,
       text: "Phones & Tablets.",
-      price: "₦ 330, 300",
-      brand: "XIOAMI Redmi 13",
+      price: "₦ 299,999,900",
+      brand: "Samsung Galaxy Z-Fold 7",
+      image: Zfold,
     },
     {
       Id: 5,
       text: "Phones & Tablets.",
-      price: "₦ 330, 300",
-      brand: "XIOAMI Redmi 13",
+      price: "₦ 2,750,000",
+      brand: "Iphone 16 Pro-max",
+      image:  Iphone16,
     },
     {
       Id: 6,
       text: "Phones & Tablets.",
-      price: "₦ 330, 300",
-      brand: "XIOAMI Redmi 13",
+      price: "₦ 3,350,000",
+      brand: "Apple Macbook Pro",
+      image: Macbook,
     },
   ];
 
@@ -91,7 +102,7 @@ const Products = () => {
         {Data.map((item) => (
           <div key={item.Id}>
             <Shop
-              img={phone}
+              image={item.image}
               text={item.text}
               price={item.price}
               brand={item.brand}
